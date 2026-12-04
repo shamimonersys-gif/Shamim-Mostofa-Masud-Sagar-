@@ -27,13 +27,13 @@ import androidx.compose.foundation.lazy.LazyRow
 import androidx.compose.foundation.lazy.items
 import androidx.compose.foundation.shape.RoundedCornerShape
 import androidx.compose.material.icons.Icons
+import androidx.compose.material.icons.automirrored.outlined.FactCheck
+import androidx.compose.material.icons.automirrored.rounded.FactCheck
 import androidx.compose.material.icons.outlined.Assessment
-import androidx.compose.material.icons.outlined.FactCheck
 import androidx.compose.material.icons.outlined.GridView
 import androidx.compose.material.icons.outlined.SpaceDashboard
 import androidx.compose.material.icons.rounded.Assessment
 import androidx.compose.material.icons.rounded.Clear
-import androidx.compose.material.icons.rounded.FactCheck
 import androidx.compose.material.icons.rounded.GridView
 import androidx.compose.material.icons.rounded.Search
 import androidx.compose.material.icons.rounded.SpaceDashboard
@@ -101,8 +101,8 @@ private val dashboardDestinations = listOf(
     NavDestination(
         tab = DashboardTab.APPROVALS,
         labelRes = R.string.nav_approvals,
-        selectedIcon = Icons.Rounded.FactCheck,
-        unselectedIcon = Icons.Outlined.FactCheck,
+        selectedIcon = Icons.AutoMirrored.Rounded.FactCheck,
+        unselectedIcon = Icons.AutoMirrored.Outlined.FactCheck,
     ),
     NavDestination(
         tab = DashboardTab.REPORTS,

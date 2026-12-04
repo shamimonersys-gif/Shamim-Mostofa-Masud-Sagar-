@@ -13,7 +13,7 @@
     <string name="server_config_title">Server IP Configuration</string>
     <string name="server_config_subtitle">সার্ভার আইপি (IP Address) দিয়ে Enter চাপুন</string>
     <string name="server_url_label">Server URL / IP Address</string>
-    <string name="server_example_hint">উদাহরণ: http://103.132.155.21:8081/</string>
+    <string name="server_example_hint">উদাহরণ: http://160.30.189.165:7700/</string>
     <string name="server_set_default">ডিফল্ট IP বসান</string>
     <string name="server_connect_continue">CONNECT &amp; CONTINUE</string>
     <string name="server_connecting">CONNECTING…</string>

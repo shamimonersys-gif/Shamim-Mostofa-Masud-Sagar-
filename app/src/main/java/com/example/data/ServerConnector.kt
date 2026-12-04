@@ -11,7 +11,20 @@ import java.net.SocketTimeoutException
 import java.net.UnknownHostException
 import java.util.concurrent.TimeUnit
 
-const val DEFAULT_SERVER_URL = "http://103.132.155.21:8081/"
+data class PresetServer(
+    val label: String,
+    val url: String,
+)
+
+val PRESET_SERVERS = listOf(
+    PresetServer("Oner Systems", "http://160.30.189.165:7700/"),
+    PresetServer("A2Z Trading", "http://103.143.148.246:7007/"),
+    PresetServer("Tech Treasure", "http://103.147.182.94:7401/"),
+    PresetServer("KR Systems", "http://103.132.155.21:7301/"),
+    PresetServer("Cotec / GreenSun", "http://103.106.118.58:7503/"),
+)
+
+const val DEFAULT_SERVER_URL = "http://160.30.189.165:7700/"
 
 sealed interface ServerProbeResult {
     data class Connected(
