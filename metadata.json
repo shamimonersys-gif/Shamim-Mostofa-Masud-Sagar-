@@ -1,0 +1,6 @@
+{
+  "name": "Oner ERP",
+  "description": "Oner ERP Suite mobile application featuring a branded auto-transitioning splash loading page and executive ERP dashboard.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

@@ -1,0 +1,60 @@
+<resources>
+    <string name="app_name">Oner ERP</string>
+    <string name="brand_suite_name">Oner ERP Suite</string>
+    <string name="brand_tagline">Secured. Simplify. Right Way</string>
+    <string name="copyright_notice">©2020-2026 Oner Systems Ltd., All Rights Reserved.</string>
+    <string name="copyright_spaced">© 2020 - 2026 Oner Systems Ltd., All Rights Reserved.</string>
+    <string name="copyright_short">©2020-2026 Oner Systems Ltd.</string>
+    <string name="loading_logo_cd">Oner ERP Suite Logo</string>
+    <string name="loading_status">Initializing workspace…</string>
+
+    <!-- Server IP Configuration Strings -->
+    <string name="server_replay_loading">লোডিং অ্যানিমেশন</string>
+    <string name="server_config_title">Server IP Configuration</string>
+    <string name="server_config_subtitle">সার্ভার আইপি (IP Address) দিয়ে Enter চাপুন</string>
+    <string name="server_url_label">Server URL / IP Address</string>
+    <string name="server_example_hint">উদাহরণ: http://103.132.155.21:8081/</string>
+    <string name="server_set_default">ডিফল্ট IP বসান</string>
+    <string name="server_connect_continue">CONNECT &amp; CONTINUE</string>
+    <string name="server_connecting">CONNECTING…</string>
+    <string name="server_web_sync_title">ওয়েব ও অ্যান্ড্রয়েড অ্যাপ সিঙ্ক (Web Sync)</string>
+    <string name="server_web_sync_body">এই IP ঠিকানার সাথে সংযুক্ত হলে ওয়েব ব্রাউজারের মতোই সরাসরি আপনার সার্ভারের লগইন সিস্টেমের সাথে কাজ করবে।</string>
+    <string name="server_clear_cd">Clear server URL</string>
+    <string name="server_icon_cd">Server configuration icon</string>
+    <string name="server_change_ip">Change IP</string>
+    <string name="server_change_ip_bn">পরিবর্তন</string>
+    <string name="server_reload_page">Reload</string>
+    <string name="server_open_dashboard">Dashboard</string>
+
+    <!-- Login Strings -->
+    <string name="login_title">Login</string>
+    <string name="login_company_label">Company *</string>
+    <string name="login_location_label">Location *</string>
+    <string name="login_username_label">Username *</string>
+    <string name="login_password_label">Password *</string>
+    <string name="login_button">Login</string>
+    <string name="login_cancel_button">Cancel</string>
+    <string name="login_signing_in">Signing in…</string>
+    <string name="login_show_password">Show password</string>
+    <string name="login_hide_password">Hide password</string>
+
+    <!-- Dashboard Strings -->
+    <string name="dashboard_title">Oner ERP Suite</string>
+    <string name="dashboard_subtitle">Enterprise Command Center</string>
+    <string name="search_modules_hint">Search modules, orders, invoices…</string>
+    <string name="nav_overview">Overview</string>
+    <string name="nav_modules">Modules</string>
+    <string name="nav_approvals">Approvals</string>
+    <string name="nav_reports">Reports</string>
+    <string name="section_kpi">Key Performance</string>
+    <string name="section_modules">ERP Modules</string>
+    <string name="section_recent_activity">Recent Activity</string>
+    <string name="section_pending_approvals">Pending Approvals</string>
+    <string name="action_approve">Approve</string>
+    <string name="action_review">Review</string>
+    <string name="action_replay_splash">Replay Splash</string>
+    <string name="action_web_portal">Web Portal</string>
+    <string name="action_logout">Logout</string>
+    <string name="empty_search_title">No matching records</string>
+    <string name="empty_search_subtitle">Try another module name, invoice ID, or status.</string>
+</resources>
